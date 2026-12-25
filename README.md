@@ -40,13 +40,9 @@ The first two previews play in slow motion. Click either title for the transpare
 
 ## Star Journey shorts
 
-| [Parasol Descent](07%20Star%20Journey%20Shorts/02%20手持阳伞缓降.gif) | [Star Takeoff and Landing](07%20Star%20Journey%20Shorts/03%20乘星起落.gif) | [Rainbow Run](07%20Star%20Journey%20Shorts/04%20彩虹跑道.gif) |
+| [Parasol Descent](07%20Star%20Journey%20Shorts/02%20手持阳伞缓降.gif) | [Star Ride](07%20Star%20Journey%20Shorts/03%20乘星起落.gif) | [Rainbow Flight](07%20Star%20Journey%20Shorts/04%20彩虹跑道.gif) |
 |:---:|:---:|:---:|
-| ![Kirby drifts from side to side while holding the parasol handle](07%20Star%20Journey%20Shorts/02%20手持阳伞缓降.gif) | ![Kirby boards a star and lands again](07%20Star%20Journey%20Shorts/03%20乘星起落.gif) | ![Kirby runs along a rainbow](07%20Star%20Journey%20Shorts/04%20彩虹跑道.gif) |
-
-**One Kirby, two ways to ride.** The star and rainbow shorts use the same transparent 64 × 69 px frames for Classic Kirby. The star and rainbow have separate layers, so Kirby changes position as he boards and dismounts without changing size. Stack these four equal-sized PNGs in order to recreate a frame.
-
-[Background](07%20Star%20Journey%20Shorts/Layers/背景.png) → [Rainbow](07%20Star%20Journey%20Shorts/Layers/彩虹.png) → [Star](07%20Star%20Journey%20Shorts/Layers/星星.png) → [Classic Kirby](07%20Star%20Journey%20Shorts/Layers/普通卡比.png)
+| ![Kirby drifts from side to side while holding the parasol handle](07%20Star%20Journey%20Shorts/02%20手持阳伞缓降.gif) | ![Kirby riding a twinkling star](07%20Star%20Journey%20Shorts/03%20乘星起落.gif) | ![Kirby flying on a star with a rainbow trail](07%20Star%20Journey%20Shorts/04%20彩虹跑道.gif) |
 
 Compare the two fire animations · [Fire Breath](07%20Star%20Journey%20Shorts/05%20烈焰吐火.gif) · [Blue Fire Breath](07%20Star%20Journey%20Shorts/06%20青焰吐火.gif)
 
@@ -93,7 +89,7 @@ Each journey breaks down into six moves. Here are three from Parasol Kirby’s t
 |:---:|:---:|:---:|
 | ![Kirby skims the grass](04%20Routes/趴地冲刺.gif) | ![Kirby vaults over a brick wall and flips before landing](04%20Routes/翻墙与空翻.gif) | ![Kirby follows the curve of a planet](04%20Routes/行星漫步.gif) |
 
-[Run](04%20Routes/奔跑.gif) · [Hop](04%20Routes/轻跳.gif) · [Star Flight](04%20Routes/乘星飞行.gif)
+[Run](04%20Routes/奔跑.gif) · [Hop](04%20Routes/轻跳.gif) · [Star Ride](04%20Routes/乘星飞行.gif)
 
 For a detour, watch Kirby [swallow a bench](02%20Actions/20%20吞下长椅.gif), [turn into a beach ball](02%20Actions/21%20沙滩球变身.gif), or [line up in the rain](02%20Actions/16%20雨天列队.gif).
 
