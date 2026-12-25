@@ -1,0 +1,36 @@
+{
+  "Pets": {
+    "valid": true,
+    "file_size_bytes": 197207,
+    "mime_type": "image/png",
+    "width": 1536,
+    "height": 2288,
+    "sprite_version": 2,
+    "cell_width": 192,
+    "cell_height": 208,
+    "frames_per_row": [
+      6,
+      8,
+      8,
+      4,
+      5,
+      8,
+      6,
+      6,
+      6,
+      8,
+      8
+    ],
+    "errors": []
+  },
+  "sha256": "f0e37b854e5623e8a72b7a25e7d2a621ff7b0540c99c918f451a45d6c9db9204",
+  "local_quality": true,
+  "variant_local_structure": 20,
+  "browser_animation_decodes": 103,
+  "mobile_width": 390,
+  "PNG": 1291,
+  "GIF": 103,
+  "walk_frame_ms": 150,
+  "adventure_frame_ms": 100,
+  "pet_sheet_validations": 20
+}
